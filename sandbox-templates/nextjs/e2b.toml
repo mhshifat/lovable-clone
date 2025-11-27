@@ -1,0 +1,17 @@
+# This is a config for E2B sandbox template.
+# You can use template ID (ncyro973hzazbabacky8) or template name (code-agent-nextjs-sandbox) to create a sandbox:
+
+# Python SDK
+# from e2b import Sandbox, AsyncSandbox
+# sandbox = Sandbox.create("code-agent-nextjs-sandbox") # Sync sandbox
+# sandbox = await AsyncSandbox.create("code-agent-nextjs-sandbox") # Async sandbox
+
+# JS SDK
+# import { Sandbox } from 'e2b'
+# const sandbox = await Sandbox.create('code-agent-nextjs-sandbox')
+
+team_id = "4f4887a9-ff6f-4190-ba89-626b53b173c3"
+start_cmd = "/compile_page.sh"
+dockerfile = "e2b.Dockerfile"
+template_name = "code-agent-nextjs-sandbox"
+template_id = "ncyro973hzazbabacky8"
